@@ -15,3 +15,6 @@ Dadurch werden folgende technische Aspekte berücksichtigt:
 * Scoped css in Vue default in components und in React durch den import von css modules
 * windi-css einbinden mittels vite plugin
 * iconify icons mittels vite plugin und auto import
+
+### frei zugängliche Apis
+[public apis](https://github.com/public-apis/public-apis)
